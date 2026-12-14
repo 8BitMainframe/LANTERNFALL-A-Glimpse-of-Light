@@ -1,6 +1,10 @@
 LANTERNFALL: A GLIMPSE OF LIGHT.
 
-You are the Keeper, last lamplighter of a drowned city. Your lantern's glow is your health, visibility, ammo, and currency — all one resource. Every shot you fire spends light and shrinks your world. Every mote you gather pushes the dark back. Survive ten waves — ten hours of night — until dawn.
+A PIXEL ART STYLE ARCADE STYLE GAME STILL WORKING OUT THE DETAILS: NO VIBECODE GAME WE GOING FOR ORIGINAL CLASSIC STYLE CREATION WITH HELP FROM AI ONLY. 
+
+You are the Keeper...!!
+The last lamplighter of a drowned city...! 
+Your lantern's glow is your health, visibility, ammo, and currency — all one resource. Every shot you fire spends light and shrinks your world. Every mote you gather pushes the dark back. Survive ten hours of night — Could You Survive ten waves until dawn?.
 ‎The hook: attacking makes you vulnerable. Every second is a wager between spending light to kill and hoarding light to see. No other arcade game folds four systems into one number this cleanly.
 ‎Design pillars
 1.
